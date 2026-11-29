@@ -135,39 +135,6 @@ npm run dev
 
 Open the local URL provided by Vite.
 
-## 🔐 Environment Variables
-
-Configure the following variables in your local environment.
-
-### Backend
-
-```env
-PORT=5000
-MONGODB_URI=your_mongodb_connection_string
-CLIENT_ORIGIN=http://localhost:5173
-LLM_PROVIDER=your_provider
-LLM_API_KEY=your_api_key
-LLM_MODEL=your_model
-LLM_BASE_URL=your_api_base_url
-```
-
-### Frontend
-
-```env
-VITE_API_URL=http://localhost:5000
-```
-
-Never commit actual API keys, passwords, or `.env` files.
-
-## 📸 Screenshots
-
-Add screenshots of:
-- Landing page
-- Student onboarding
-- Career recommendations
-- Skill assessment
-- AI-generated roadmap
-- Progress dashboard
 
 ## 🚀 Future Enhancements
 
