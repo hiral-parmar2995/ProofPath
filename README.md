@@ -4,7 +4,7 @@
 > From career confusion to career clarity. Discover your path, identify your skill gaps, and build your future with AI.
 
 ## 🌐 Live Demo
-[Visit ProofPath](ADD_YOUR_DEPLOYED_FRONTEND_URL)
+[Visit ProofPath](https://proofpath-tk45.netlify.app/)
 
 ## 🎥 Project Demonstration Video
 [Watch the Working Project Demo](ADD_YOUR_GOOGLE_DRIVE_VIDEO_LINK)
