@@ -187,7 +187,7 @@ Add screenshots of:
 
 **Hiral Parmar**
 
-GitHub: [hiral-parmar-2995](https://github.com/hiral-parmar-2995)
+GitHub: [hiral-parmar-2995](https://github.com/hiral-parmar2995)
 
 ---
 
