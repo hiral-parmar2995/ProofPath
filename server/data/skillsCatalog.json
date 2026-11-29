@@ -1,0 +1,72 @@
+{
+  "levels": [
+    { "level": 0, "label": "Not demonstrated", "meaning": "No evidence yet." },
+    { "level": 1, "label": "Foundation", "meaning": "Can explain core concepts and do guided tasks." },
+    { "level": 2, "label": "Working", "meaning": "Can solve typical tasks independently." },
+    { "level": 3, "label": "Job-ready", "meaning": "Handles realistic tasks, edge cases and trade-offs." }
+  ],
+  "skills": [
+    { "id": "python", "name": "Python", "category": "Programming" },
+    { "id": "sql", "name": "SQL", "category": "Data" },
+    { "id": "excel", "name": "Excel / Spreadsheets", "category": "Data" },
+    { "id": "data-cleaning", "name": "Data Cleaning (pandas)", "category": "Data" },
+    { "id": "statistics", "name": "Statistics", "category": "Math" },
+    { "id": "data-viz", "name": "Data Visualization", "category": "Data" },
+    { "id": "git", "name": "Git & GitHub", "category": "Tools" },
+    { "id": "html-css", "name": "HTML & CSS", "category": "Frontend" },
+    { "id": "javascript", "name": "JavaScript", "category": "Programming" },
+    { "id": "react", "name": "React", "category": "Frontend" },
+    { "id": "nodejs-express", "name": "Node.js & Express", "category": "Backend" },
+    { "id": "rest-apis", "name": "REST APIs", "category": "Backend" },
+    { "id": "databases", "name": "Databases (MongoDB / SQL design)", "category": "Backend" },
+    { "id": "linear-algebra", "name": "Linear Algebra", "category": "Math" },
+    { "id": "ml-fundamentals", "name": "Machine Learning Fundamentals", "category": "ML" },
+    { "id": "model-evaluation", "name": "Model Evaluation", "category": "ML" },
+    { "id": "deep-learning-basics", "name": "Deep Learning Basics", "category": "ML" }
+  ],
+  "roles": [
+    {
+      "id": "data-analyst",
+      "name": "Data Analyst",
+      "description": "Turns raw data into answers using SQL, spreadsheets, Python and charts.",
+      "requirements": [
+        { "skillId": "sql", "targetLevel": 3, "weight": 3 },
+        { "skillId": "excel", "targetLevel": 2, "weight": 2 },
+        { "skillId": "python", "targetLevel": 2, "weight": 2 },
+        { "skillId": "data-cleaning", "targetLevel": 2, "weight": 2 },
+        { "skillId": "statistics", "targetLevel": 2, "weight": 3 },
+        { "skillId": "data-viz", "targetLevel": 2, "weight": 2 },
+        { "skillId": "git", "targetLevel": 1, "weight": 1 }
+      ]
+    },
+    {
+      "id": "full-stack-developer",
+      "name": "Full Stack Developer",
+      "description": "Builds complete web apps: UI, server, API and database.",
+      "requirements": [
+        { "skillId": "html-css", "targetLevel": 3, "weight": 2 },
+        { "skillId": "javascript", "targetLevel": 3, "weight": 3 },
+        { "skillId": "react", "targetLevel": 2, "weight": 3 },
+        { "skillId": "nodejs-express", "targetLevel": 2, "weight": 3 },
+        { "skillId": "rest-apis", "targetLevel": 2, "weight": 2 },
+        { "skillId": "databases", "targetLevel": 2, "weight": 3 },
+        { "skillId": "git", "targetLevel": 2, "weight": 1 }
+      ]
+    },
+    {
+      "id": "ai-ml-engineer",
+      "name": "AI/ML Engineer",
+      "description": "Trains, evaluates and ships machine learning models.",
+      "requirements": [
+        { "skillId": "python", "targetLevel": 3, "weight": 3 },
+        { "skillId": "linear-algebra", "targetLevel": 2, "weight": 2 },
+        { "skillId": "statistics", "targetLevel": 2, "weight": 3 },
+        { "skillId": "data-cleaning", "targetLevel": 2, "weight": 2 },
+        { "skillId": "ml-fundamentals", "targetLevel": 2, "weight": 3 },
+        { "skillId": "model-evaluation", "targetLevel": 2, "weight": 2 },
+        { "skillId": "deep-learning-basics", "targetLevel": 1, "weight": 1 },
+        { "skillId": "git", "targetLevel": 1, "weight": 1 }
+      ]
+    }
+  ]
+}

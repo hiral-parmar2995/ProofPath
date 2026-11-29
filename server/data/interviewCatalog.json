@@ -1,0 +1,26 @@
+{
+  "data-analyst": [
+    { "id": "i-da-1", "question": "Walk me through how you would find the top 5 products by revenue last quarter using SQL.", "whyAsked": "Checks that you can combine filtering, joins, aggregation and ordering without prompting.", "skillIds": ["sql"] },
+    { "id": "i-da-2", "question": "A stakeholder says a dashboard number looks wrong. How do you investigate?", "whyAsked": "Tests data validation habits and whether you trace a number back to its source.", "skillIds": ["sql", "data-cleaning"] },
+    { "id": "i-da-3", "question": "Explain mean versus median to a non-technical manager.", "whyAsked": "Analysts translate statistics into plain language, and this checks you understand outliers.", "skillIds": ["statistics"] },
+    { "id": "i-da-4", "question": "How do you decide which chart to use for a given question?", "whyAsked": "Shows you choose visuals to fit the message instead of by habit.", "skillIds": ["data-viz"] },
+    { "id": "i-da-5", "question": "How would you handle missing values in an important column?", "whyAsked": "There is no single right answer, so interviewers look for reasoning about the cause and the impact.", "skillIds": ["data-cleaning"] },
+    { "id": "i-da-6", "question": "Describe a project where you used Excel or Python to answer a real question. What did you find?", "whyAsked": "Tests whether you can finish an analysis and communicate the result, which is the core of the job.", "skillIds": ["excel", "python"] }
+  ],
+  "full-stack-developer": [
+    { "id": "i-fs-1", "question": "What happens between typing a URL in the browser and seeing the page?", "whyAsked": "A broad check of how HTTP, servers and rendering connect.", "skillIds": ["rest-apis", "html-css"] },
+    { "id": "i-fs-2", "question": "What is the difference between state and props in React?", "whyAsked": "Checks that you understand data flow, which most React bugs come from.", "skillIds": ["react"] },
+    { "id": "i-fs-3", "question": "Explain promises and async/await. How do you handle an error in each?", "whyAsked": "Asynchronous code is everywhere in web work and is a common source of subtle bugs.", "skillIds": ["javascript"] },
+    { "id": "i-fs-4", "question": "When would you choose MongoDB over a relational database, and when not?", "whyAsked": "Looks for trade-off thinking rather than a favourite tool.", "skillIds": ["databases"] },
+    { "id": "i-fs-5", "question": "How would you design the endpoints for a to-do app, including error responses?", "whyAsked": "Tests API design habits: resource naming, status codes and consistency.", "skillIds": ["rest-apis", "nodejs-express"] },
+    { "id": "i-fs-6", "question": "You and a teammate changed the same file. How do you resolve the merge conflict?", "whyAsked": "Everyday teamwork with Git, so it shows whether you have worked in a team workflow.", "skillIds": ["git"] }
+  ],
+  "ai-ml-engineer": [
+    { "id": "i-ml-1", "question": "Explain the bias-variance trade-off with an example.", "whyAsked": "A classic check that you understand why models underfit and overfit.", "skillIds": ["ml-fundamentals"] },
+    { "id": "i-ml-2", "question": "What is data leakage and how do you prevent it?", "whyAsked": "Leakage produces results that look great and fail in production, so interviewers probe for it.", "skillIds": ["ml-fundamentals", "model-evaluation"] },
+    { "id": "i-ml-3", "question": "When would you optimise for precision over recall?", "whyAsked": "Tests whether you connect metrics to the cost of different mistakes.", "skillIds": ["model-evaluation"] },
+    { "id": "i-ml-4", "question": "Explain gradient descent in plain language.", "whyAsked": "The basis of most training, and a fair test of whether you can explain it simply.", "skillIds": ["deep-learning-basics"] },
+    { "id": "i-ml-5", "question": "Why does linear algebra matter for machine learning?", "whyAsked": "Checks that you see vectors and matrices as the data structures behind models.", "skillIds": ["linear-algebra"] },
+    { "id": "i-ml-6", "question": "Walk me through cleaning a messy dataset before training a model.", "whyAsked": "Most ML work is data preparation, so this reveals practical experience.", "skillIds": ["data-cleaning", "python"] }
+  ]
+}

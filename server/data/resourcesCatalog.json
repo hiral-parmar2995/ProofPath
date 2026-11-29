@@ -1,0 +1,308 @@
+[
+  {
+    "id": "r-python-1",
+    "skillId": "python",
+    "title": "W3Schools Python Tutorial",
+    "url": "https://www.w3schools.com/python/",
+    "type": "article",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-python-2",
+    "skillId": "python",
+    "title": "The Python Tutorial (official docs)",
+    "url": "https://docs.python.org/3/tutorial/",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-sql-1",
+    "skillId": "sql",
+    "title": "SQLBolt: interactive SQL lessons",
+    "url": "https://sqlbolt.com/",
+    "type": "article",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-sql-2",
+    "skillId": "sql",
+    "title": "Mode SQL Tutorial",
+    "url": "https://mode.com/sql-tutorial/",
+    "type": "article",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-excel-1",
+    "skillId": "excel",
+    "title": "Exceljet",
+    "url": "https://exceljet.net/",
+    "type": "article",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-excel-2",
+    "skillId": "excel",
+    "title": "Microsoft Excel help and training",
+    "url": "https://support.microsoft.com/en-us/excel",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-datacleaning-1",
+    "skillId": "data-cleaning",
+    "title": "10 minutes to pandas",
+    "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+    "type": "docs",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-datacleaning-2",
+    "skillId": "data-cleaning",
+    "title": "pandas: working with missing data",
+    "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-statistics-1",
+    "skillId": "statistics",
+    "title": "Khan Academy: Statistics and Probability",
+    "url": "https://www.khanacademy.org/math/statistics-probability",
+    "type": "course",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-statistics-2",
+    "skillId": "statistics",
+    "title": "Seeing Theory (Brown University)",
+    "url": "https://seeing-theory.brown.edu/",
+    "type": "article",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-dataviz-1",
+    "skillId": "data-viz",
+    "title": "From Data to Viz: choosing a chart",
+    "url": "https://www.data-to-viz.com/",
+    "type": "article",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-dataviz-2",
+    "skillId": "data-viz",
+    "title": "Matplotlib quick start guide",
+    "url": "https://matplotlib.org/stable/users/explain/quick_start.html",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-git-1",
+    "skillId": "git",
+    "title": "Pro Git book (free)",
+    "url": "https://git-scm.com/book/en/v2",
+    "type": "docs",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-git-2",
+    "skillId": "git",
+    "title": "GitHub Docs: Hello World",
+    "url": "https://docs.github.com/en/get-started/start-your-journey/hello-world",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-htmlcss-1",
+    "skillId": "html-css",
+    "title": "MDN Learn web development",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn",
+    "type": "docs",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-htmlcss-2",
+    "skillId": "html-css",
+    "title": "web.dev Learn CSS",
+    "url": "https://web.dev/learn/css",
+    "type": "course",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-javascript-1",
+    "skillId": "javascript",
+    "title": "The Modern JavaScript Tutorial",
+    "url": "https://javascript.info/",
+    "type": "article",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-javascript-2",
+    "skillId": "javascript",
+    "title": "MDN JavaScript Guide",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-react-1",
+    "skillId": "react",
+    "title": "React: Learn (official)",
+    "url": "https://react.dev/learn",
+    "type": "docs",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-react-2",
+    "skillId": "react",
+    "title": "React tutorial: Tic-Tac-Toe",
+    "url": "https://react.dev/learn/tutorial-tic-tac-toe",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-express-1",
+    "skillId": "nodejs-express",
+    "title": "Express: getting started",
+    "url": "https://expressjs.com/en/starter/installing.html",
+    "type": "docs",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-express-2",
+    "skillId": "nodejs-express",
+    "title": "Node.js: introduction",
+    "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-rest-1",
+    "skillId": "rest-apis",
+    "title": "MDN: an overview of HTTP",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+    "type": "docs",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-rest-2",
+    "skillId": "rest-apis",
+    "title": "REST API Tutorial",
+    "url": "https://restfulapi.net/",
+    "type": "article",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-databases-1",
+    "skillId": "databases",
+    "title": "MongoDB: getting started",
+    "url": "https://www.mongodb.com/docs/manual/tutorial/getting-started/",
+    "type": "docs",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-databases-2",
+    "skillId": "databases",
+    "title": "PostgreSQL official tutorial",
+    "url": "https://www.postgresql.org/docs/current/tutorial.html",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-linalg-1",
+    "skillId": "linear-algebra",
+    "title": "3Blue1Brown: Essence of Linear Algebra",
+    "url": "https://www.3blue1brown.com/topics/linear-algebra",
+    "type": "video",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-linalg-2",
+    "skillId": "linear-algebra",
+    "title": "MIT OCW 18.06 Linear Algebra",
+    "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+    "type": "course",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-mlfund-1",
+    "skillId": "ml-fundamentals",
+    "title": "Google Machine Learning Crash Course",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "type": "course",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-mlfund-2",
+    "skillId": "ml-fundamentals",
+    "title": "scikit-learn: basic tutorial",
+    "url": "https://scikit-learn.org/stable/tutorial/basic/tutorial.html",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": null
+  },
+  {
+    "id": "r-modeleval-1",
+    "skillId": "model-evaluation",
+    "title": "scikit-learn: model evaluation",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "type": "docs",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-modeleval-2",
+    "skillId": "model-evaluation",
+    "title": "scikit-learn: cross-validation",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-dl-1",
+    "skillId": "deep-learning-basics",
+    "title": "3Blue1Brown: Neural Networks",
+    "url": "https://www.3blue1brown.com/topics/neural-networks",
+    "type": "video",
+    "level": 1,
+    "verifiedAt": "2026-11-29"
+  },
+  {
+    "id": "r-dl-2",
+    "skillId": "deep-learning-basics",
+    "title": "PyTorch: Learn the Basics",
+    "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+    "type": "docs",
+    "level": 2,
+    "verifiedAt": "2026-11-29"
+  }
+]
