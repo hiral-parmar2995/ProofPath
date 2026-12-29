@@ -6,9 +6,6 @@
 ## 🌐 Live Demo
 [Visit ProofPath](https://proofpath-tk45.netlify.app/)
 
-## 🎥 Project Demonstration Video
-[Watch the Working Project Demo](https://youtu.be/gBEg6aUUrcA)
-
 ## 📌 About the Project
 
 ProofPath is an AI-powered career development platform designed to help students and fresh graduates make informed career decisions and become industry-ready.
